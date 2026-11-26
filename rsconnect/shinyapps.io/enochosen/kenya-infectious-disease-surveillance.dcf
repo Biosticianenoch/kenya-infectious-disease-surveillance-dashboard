@@ -1,0 +1,11 @@
+name: kenya-infectious-disease-surveillance
+title: Kenya Infectious Disease Surveillance Dashboard
+username: enochosen
+account: enochosen
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18533609
+appGuid:
+bundleId: 12872829
+url: https://enochosen.shinyapps.io/kenya-infectious-disease-surveillance/
+version: 1
