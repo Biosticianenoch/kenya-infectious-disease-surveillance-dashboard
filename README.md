@@ -2,6 +2,14 @@
 
 **An interactive epidemiological surveillance and public health decision-support platform built with R Shiny.**
 
+## Live Application
+
+**Explore the interactive dashboard:**
+
+[![Launch Dashboard](https://img.shields.io/badge/Launch-Live%20Dashboard-orange?style=for-the-badge&logo=shiny)](https://enochosen.shinyapps.io/kenya-infectious-disease-surveillance/)
+
+🔗 **Live URL:** https://enochosen.shinyapps.io/kenya-infectious-disease-surveillance/
+
 [![R](https://img.shields.io/badge/R-4.6%2B-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
 [![Shiny](https://img.shields.io/badge/Framework-R%20Shiny-blue)](https://shiny.posit.co/)
 [![Dashboard](https://img.shields.io/badge/Application-Interactive%20Dashboard-orange)](https://www.shinyapps.io/)
